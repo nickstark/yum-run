@@ -21,7 +21,7 @@ const pick = a => a[Math.floor(Math.random() * a.length)];
 
 /* ---------------- storage ---------------- */
 const KEY_SET = 'yumrun.settings', KEY_ORDER = 'yumrun.order';
-const DEFAULTS = { home:[45.08, -93.08], homeSet:false, radiusMi:1.5, minutes:5, follow:true, sound:true };
+const DEFAULTS = { home:[44.98, -93.27], homeSet:false, radiusMi:1.5, minutes:5, follow:true, sound:true };
 const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } };
 const save = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 let settings = { ...DEFAULTS, ...load(KEY_SET, {}) };
